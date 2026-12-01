@@ -9,13 +9,14 @@ Optional: `python3 -m http.server 8000` in this folder, then open http://localho
 ## Pages
 index (Home), reels, article, login, join, roles, member (dashboard), member-submit,
 admin (dashboard), admin-edit, admin-review, admin-users, admin-upload.
-Login button goes to the member dashboard. "Open the admin demo" on the login page goes to the admin dashboard.
-There are no real accounts, uploads or databases. It is a UI prototype.
+Login goes to the member dashboard. "Open the admin demo" on the login page goes to the admin dashboard.
+No real accounts, uploads or database. It is a UI prototype.
 
 ## Features
-- Light and dark theme (dark is true black). Toggle in the header, choice is saved in the browser.
-- Responsive: phone, tablet, laptop, large desktop. Mobile menu under 1024px.
-- Home filter chips, FAQ accordion.
+- Light and dark theme (dark is true black). Header toggle, choice is saved.
+- Responsive: phone, tablet, laptop, large desktop. Mobile menu, collapsible admin/member nav, table cards on phones.
+- Motion: page fade, hero entrance and endlessly drifting hero card columns (up/down), stronger button hover/press/focus motion, scroll reveals, hover and press states, count-up stats,
+  smooth theme crossfade, menu and accordion animation. Respects prefers-reduced-motion.
 
 ## Structure
 assets/css/styles.css, assets/js/main.js, assets/fonts (Plus Jakarta Sans, self-hosted).
